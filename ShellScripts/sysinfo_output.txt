@@ -1,0 +1,15 @@
+==================================================
+Name: <Your Name> | Roll No: <Your Roll Number>
+Date: Wed Dec  2 16:08:45 UTC 2026
+==================================================
+CPU Model : Intel(R) Core(TM) i5-14450HX
+CPU Cores : 16
+Memory    : Total: 11Gi | Used: 558Mi
+--------------------------------------------------
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     89 systemd-udevd    0.0
+    158 networkd-dispat  0.0
+==================================================
+Report generated successfully.
