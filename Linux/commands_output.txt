@@ -24,7 +24,7 @@ root           1  0.2  0.1  24572 15552 ?        Ss   15:59   0:00 /sbin/init
 root           2  0.0  0.0   3820  2524 hvc0     Sl+  15:59   0:00 /init
 root           3  0.0  0.0   3680  2216 hvc0     S+   15:59   0:00 init-watcher
 root           7  0.0  0.0   3820  2292 hvc0     Sl+  15:59   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          47  0.0  0.1  50676 18556 ?        S<s  15:59   0:00 /usr/lib/systemd/systemd-journald
+root          47  0.0  0.1  50676 18812 ?        S<s  15:59   0:00 /usr/lib/systemd/systemd-journald
 systemd+      82  0.0  0.1  22416 14504 ?        Ss   15:59   0:00 /usr/lib/systemd/systemd-resolved
 root          89  0.0  0.1  34924 12168 ?        Ss   15:59   0:00 /usr/lib/systemd/systemd-udevd
 root         109  0.0  0.0   2888  1952 ?        Ss   15:59   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
@@ -54,5 +54,5 @@ tmpfs           1.2G   12K  1.2G   1% /run/user/1000
 
 === free -h ===
                total        used        free      shared  buff/cache   available
-Mem:            11Gi       565Mi        10Gi       4.1Mi       182Mi        10Gi
+Mem:            11Gi       559Mi        10Gi       4.1Mi       275Mi        10Gi
 Swap:          3.0Gi          0B       3.0Gi
